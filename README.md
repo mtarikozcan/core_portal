@@ -137,3 +137,7 @@ Kapatma komutu normalde demo üzerinde yaptığınız değişiklikleri de siler;
 `Program.cs`: servisler, kimlik, yönlendirme. `Models`: entity, form ve ViewModel sınıfları. `Data`: DbContext, migration, seed ve çakışma tanıma. `Controllers`: MVC/API istekleri. `Views`: Razor HTML şablonları. `Services`: GitHub istemcisi. `wwwroot`: CSS/JavaScript. `docs`: faz belgeleri ve başlangıç öğrenme rehberi.
 
 Önceki faz belgeleri ve öğrenme rehberi, hazırlanma tarihindeki başlangıç sürümünü anlatır. Yeni ekranlar için bu README ve `docs/Portal_Tamamlama_Notlari.md` güncel kaynaktır. Dersin Drive, video, public depo ve her öğrencinin kendi hesabından katkı şartları ayrıca takip edilmelidir.
+
+## Drive 
+
+https://drive.google.com/drive/u/0/folders/1KkMXdNWe5kfElBuY7TF9GPU_Kwzv0tej
